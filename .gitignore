@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# KiCad local/cache/temporary files
+*.kicad_prl
+*.kicad_sch-bak
+*.lck
+fp-info-cache
+
+# KiCad auto-backups
+*-backups/
+
