@@ -1,6 +1,6 @@
 # PWM Fan Control Board
 
-![PWM Fan Controller Logo](./assets/pwm_fan_controller_logo.png)
+<img src="./assets/pwm_fan_controller_logo.png" alt="PWM Fan Controller Logo" width="120" />
 
 Hardware design files for a PWM fan controller PCB.
 
