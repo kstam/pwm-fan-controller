@@ -10,3 +10,4 @@ fp-info-cache
 # KiCad auto-backups
 *-backups/
 
+secrets.yaml
