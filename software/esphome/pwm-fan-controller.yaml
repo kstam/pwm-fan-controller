@@ -1,5 +1,5 @@
 substitutions:
-  device_name: pwm-fan-controller
+  device_name: pwm-fan-controller-5v
   friendly_name: PWM Fan Controller 5V
   # Noctua NF-A12x25 5V PWM nominal max speed (spec: 1900 RPM +/-10%)
   fan_max_rpm: "1900"
@@ -75,7 +75,7 @@ output:
 fan:
   - platform: speed
     id: rack_fan
-    name: "${friendly_name} Fan"
+    name: "Fan"
     output: fan_pwm_output
     speed_count: 100
     restore_mode: RESTORE_DEFAULT_ON
@@ -84,10 +84,10 @@ sensor:
   - platform: sht3xd
     temperature:
       id: ambient_temperature
-      name: "${friendly_name} Temperature"
+      name: "Temperature"
     humidity:
       id: ambient_humidity
-      name: "${friendly_name} Humidity"
+      name: "Humidity"
     address: 0x44
     update_interval: 10s
 
@@ -108,7 +108,7 @@ sensor:
 
   - platform: template
     id: fan_rpm
-    name: "${friendly_name} RPM"
+    name: "RPM"
     unit_of_measurement: "rpm"
     accuracy_decimals: 0
     update_interval: 1s
@@ -120,7 +120,7 @@ sensor:
 
   - platform: template
     id: actual_fan_speed_pct
-    name: "${friendly_name} Actual Fan Speed"
+    name: "Actual Fan Speed"
     icon: mdi:fan-speed-1
     unit_of_measurement: "%"
     accuracy_decimals: 0
@@ -142,12 +142,12 @@ sensor:
       return pct;
 
   - platform: wifi_signal
-    name: "${friendly_name} WiFi Signal"
+    name: "WiFi Signal"
     update_interval: 60s
 
   - platform: uptime
-    name: "${friendly_name} Uptime"
+    name: "Uptime"
 
 text_sensor:
   - platform: version
-    name: "${friendly_name} ESPHome Version"
+    name: "ESPHome Version"
